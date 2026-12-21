@@ -1,5 +1,7 @@
 navigation:
+  - href: /feature
+    label: Curated Features
   - href: /search
-    label: Works
+    label: Browse
   - href: /about
     label: About

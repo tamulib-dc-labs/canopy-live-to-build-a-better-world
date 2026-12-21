@@ -12,6 +12,8 @@ export const components = {
   LogoStrip: './LogoStrip.tsx',
   ManifestHomepage: './ManifestHomepage.tsx',
   Slideshow: './Slideshow.tsx',
+  FeatureGrid: './FeatureGrid.tsx',
+  FeatureNavigation: './FeatureNavigation.tsx',
 };
 
 // Map browser-only components to their source files; the builder bundles

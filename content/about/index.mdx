@@ -1,88 +1,31 @@
 ---
-title: About
-description: Canopy IIIF makes easy the creation of digital projects for libraries, archives, and museums. An open-source project of Northwestern University Libraries.
-image: https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5/950,520,7100,4740/!1200,630/0/default.jpg
-referencedManifests:
-  - https://api.dc.library.northwestern.edu/api/v2/works/4bdb5a22-6c7f-498d-8e6e-e49ea9bc4778?as=iiif
-  - https://api.dc.library.northwestern.edu/api/v2/works/c26591b2-994b-4ba3-a87e-9124419fa91b?as=iiif
-  - https://api.dc.library.northwestern.edu/api/v2/works/d4c62d7f-f50d-4b29-85e0-5d380675bec7?as=iiif
-canonical: https://nulib-ds.github.io/canopy/about/index.html
+title: "About the Exhibit"
+description: "An introduction to Live To Build A Better World, an exhibit at Cushing Memorial Library & Archives on science fiction and human-caused climate change."
+image: /images/climate-change-feature.jpg
 ---
 
-import {CanopyDiagram} from "@canopy-iiif/app/ui/server";
+# Exhibit Introduction
 
-# About
+We live in a time of unprecedented natural transformation. The phenomenon of anthropogenic climate change is already radically reshaping Planet Earth and the lives of every living thing upon it. Global warming is bringing with it increasingly intense storm systems, longer droughts, more frequent heat waves, greater extremes in global temperatures, progressively unstable weather patterns, and the disappearance of glaciers and the Arctic ice pack. Human activity - thanks to things like heedless industrial development, technological advances, higher population growth requiring greater levels of food, clean water, and other necessities, and simple corporate and political greed - continues to diminish the wild places of the Earth and bring extinction to countless species of animal and plant life. The next decades are going to require major reshifting in the ways in which we interact with our natural environment in order to preserve what we can of it, as well as to preserve ourselves.
 
-Using [IIIF collections and manifests](https://iiif.io/api/presentation/3.0/#21-defined-types) as a data source, Canopy IIIF (Canopy) generates a scholarly digital projects platform that transforms provided digital collections into an accessible, discoverable research environment. Built on modern web standards and leveraging the interoperability of IIIF, Canopy creates static sites that extend existing IIIF resources while providing advanced localized search capabilities, contextual navigation, and customizable presentation layers.
+![Exhibit graphic: “Live to Build A Better World, January 19th – June 30th” lettered over a flooded, overgrown city](/images/climate-change-feature.jpg)
 
-![Diagram of a canopy digital project source](https://nulib-ds.github.io/canopy/canopy-diagram.png)
+Since its modern inception in the early 19th century, science fiction has both predicted and commented upon the scientific phenomena of its day - the development of chemistry and physics as systemic sciences, rocketry, the possibility of extraterrestrial life, quantum mechanics, atomic weapons, space travel, computers, genetic engineering, and nanotechnology. It has also provided fictional lenses through which to observe faults in our societal structures and the ways in which we treat each other and the world around us. Climate change is no exception to this trend.
 
-<ButtonWrapper variant="interstitial" text="Have an idea for a project?">
-  <Button href="/about/get-started" label="Get started" />
-  <Button
-    href="https://nulib-ds.github.io/canopy/docs/"
-    label="Read documentation"
-    variant="secondary"
-  />
-</ButtonWrapper>
+The most existential threats demand the most creative reactions and responses. We have always asked the question, “How will we react in the face of overwhelming change that creates an entirely new world?” For that question, science fiction has provided limitless answers, some of which are explored here. Will we return disorder for disorder, inflicting violence and savagery on our fellow human beings as the world falls apart? Will we become creatures adapting to new societies governed by devastating heat, or by rising waters, or by new and strange forms of life? Will we flee the planet we have destroyed altogether for a new world? Will we turn our ingenuity and intelligence towards solving the problems we have made for ourselves? Will we, as science journalist and SF author Annalee Newitz puts it, “scatter, adapt, and remember”, reforming ourselves into new social orders yet bearing the memory of all that went before us?
 
-## Overview
+Human beings are storytellers. We have always been so. The stories we tell reflect our perceptions of ourselves and the world around us, a fact no less true for stories we tell of environmental change. In these stories we see human nature in all its facets, from the darkest parts of ourselves to our brightest. We face immensely troubled and difficult years ahead and, yes, in moments like this human beings often despair. They fear, and they lash out, and they succumb to greed and selfishness and xenophobia and desperation and surrender. The number of books and films set in post-apocalyptic wastelands are legion, and many of the materials in this exhibit document these kinds of moments.
 
-Picture a scenario where we have three providers with digitized items relating to a famous individual:
+But there is also optimism, and determination, and resilience, and enduring human connection through the worst of times. You will see these here, too, because we need them more than ever. History tells us that there is more room for hope in the aftermath of catastrophe than we might suppose. In her 2009 book _A Paradise Built In Hell: The Extraordinary Communities that Arise in Disaster_), Rebecca Solnit points out that “[i]n the wake of an earthquake, a bombing, or a major storm, most people are altruistic, urgently engaged in caring for themselves and those around them, strangers and neighbors as well as friends and loved ones. The image of the selfish, panicky, or regressively savage human being in times of disaster has little truth to it...often the worst behavior in the wake of a calamity is on the part of those who believe that others will behave savagely and that they themselves are taking defensive measures against barbarism.”[Even during the recent COVID-19 pandemic, true, we saw so many examples of utter selfishness or wilful ignorance from fools and from dishonest people and governments. But we also tok heart in the countless instances of health care workers risking their lives daily to treat the sick, and the volunteers giving time and energy to support them; low-paid workers like cashiers and home care aides and custodians who soldier on in making sure society still runs; and ordinary people rich with empathy and a desire to help protect their fellows.]
 
-- _30 manifests_ of manuscripts from **Collection A**;
-- _15 manifests_ of portraits from **Collection B**;
-- and _5 manifests_ of scrapbooks sourced **directly** and not part of structured collection.
+In this unprecedented existential crisis that we face, we face it together as a species. The same fate awaits the entire planet. We hope that this exhibit will not only thrill you with stories of darkness, but will inspire you with tales of progress and light. It can be all too easy to give in to pessimism about our future; resist it, so we may survive. To quote Jyn Erso from the film _Rogue One: A Star Wars Story,_ “rebellions are built on hope.” The fact that we have told stories for millennia about how things _might_ be different, and passed on stories to the next generations - that act of storytelling is a hopeful act of survival. A rebellion against the state of things - against _any_ state of things - needs hope. May you find that here.
 
-A team is tasked with building out a unified digital project for these items that allows users to browse their content, as well as interact with contextual essays, timelines, and maps. By using Canopy, implementers can quickly stand-up a working project with every manifest becoming its own work page, authored Markdown files providing context, and both streams feeding a shared search index before everything is written out to static HTML, CSS, and data assets. The diagram below walks through that pipeline so you can see how these raw manifests become a ready-to-host digital project.
+This exhibit was envisioned, created, and curated by Jeremy Brett, Shelby Hebert, and Vincent (then Heathryn) Livingston.
 
-<CanopyDiagram />
+## Contact
 
-Comprehensive [documentation](https://nulib-ds.github.io/canopy/docs/) is integrated into the application and serves as both a development guide and a demonstration of Canopy's potential for digital scholarship and humanities projects. To highlight what Canopy can do, this paragraph is authored in markdown from [a simple text file](https://github.com/nulib-ds/canopy-template/blob/main/content/about/index.mdx?plain=1) and below is an example of an `<Image>` component rendering a IIIF image resource along with an inline annotation and caption. This same image is provided by Northwestern University Libraries as a [IIIF Manifest](https://api.dc.library.northwestern.edu/api/v2/works/4bdb5a22-6c7f-498d-8e6e-e49ea9bc4778?as=iiif) from their [Digital Collections platform](https://dc.library.northwestern.edu/items/4bdb5a22-6c7f-498d-8e6e-e49ea9bc4778) and [aggregated into this project](https://nulib-ds.github.io/canopy/works/the-town-and-pass-of-boondi-in-rajpootana.html) as a static page during the Canopy build process.
-
-<Image
-  src="https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5"
-  isTiledImage={true}
-  height="500px"
-  alt="Painting of the The town & pass of Boondi, in Rajpootana"
-  caption="The town & pass of Boondi, in Rajpootana - Situated on a southern slope of a hill at the end of a long range, the town of Boondi was the capital of the Rajput principality of that name. The palace of the Raja is a large masonry stone building about half way up the hill, according to Grindlay, with a kind of fortification extending to the top."
-  annotations={[
-        {
-          annotation: {
-            id: "https://iiif.dc.library.northwestern.edu/iiif/3/f7409acd-e3f9-496a-b733-81f46d4ffa4f/annotation/0",
-            type: "Annotation",
-            motivation: ["tagging"],
-            body: [
-              {
-                id: "https://iiif.dc.library.northwestern.edu/iiif/3/f7409acd-e3f9-496a-b733-81f46d4ffa4f/annotation/0/body/0",
-                type: "TextualBody",
-                value: "Five individuals traveling.",
-              },
-            ],
-            target: {
-              type: "SpecificResource",
-              source: {
-                id: "https://iiif.dc.library.northwestern.edu/iiif/3/f7409acd-e3f9-496a-b733-81f46d4ffa4f/canvas/1",
-                type: "Canvas",
-              },
-              selector: {
-                type: "FragmentSelector",
-                value: "xywh=1900,4050,1500,1000",
-              },
-            },
-          },
-          targetIndex: 0,
-        }
-      ]}
-
-/>
-
-As authors create content using Markdown, they can reference the source material directly within the text using the `<ReferencedItems />` component below. This component dynamically generates a list of all IIIF Manifests that have been explicitly referenced within the markdown content of the page.
-
-<ReferencedItems />
-
-## Colophon
-
-Canopy is an open-source project of [Northwestern University Libraries](https://www.library.northwestern.edu/), where it supports digital scholarship in many forms. The project was originally created by [Mat Jordan](https://github.com/mathewjordan) _(Northwestern University)_ and [Mark Baggett](https://github.com/markpbaggett) _(Texas A&M University)_ as a method to quickly build exhibit style digital humanities projects that extend existing digital collections using IIIF Collections and Manifests. This example site is built from the [Donald K. Adams and Lawrence D. Stewart Collection of Prints](https://dc.library.northwestern.edu/collections/94536627-cfdf-413c-852b-0cb16d986da3) and the [Indian Paintings on Mica](https://dc.library.northwestern.edu/collections/7ac5769f-a1d9-4227-a350-bf8bd8b1cddc) collection hosted by Northwestern University Libraries' [Digital Collections](https://dc.library.northwestern.edu/).
-
-Canopy uses the [IIIF Presentation API](https://iiif.io/api/presentation/3.0/) to deliver rich media from providing institutions, [Markdown as MDX](https://mdxjs.com/) for authoring contextual content and layout, [TailwindCSS](https://tailwindcss.com/) for the user interface, and a static [FlexSearch](https://github.com/nextapps-de/flexsearch) index for search. Easy aggregation and retrieval of IIIF resources is made possible by the [IIIF helpers](https://github.com/IIIF-Commons/iiif-helpers) developed by [Stephen Fraser](https://github.com/stephenwf). In addition, [Clover IIIF](https://github.com/samvera-labs/clover-iiif), developed by Northwestern University Libraries with contributions from other institutions, is integral to Canopy and provides the rendering of IIIF resources, annotations, and metadata throughout the interface.
+**Jeremy Brett**  
+Associate Librarian and Curator, Science Fiction and Fantasy Research Collection  
+Cushing Memorial Library and Archives  
+[jwbrett@library.tamu.edu](mailto:jwbrett@library.tamu.edu)  
+(979) 458-7882

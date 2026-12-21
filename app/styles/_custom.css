@@ -454,3 +454,32 @@
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
+
+/* AUX's college header only shows its search inside the mobile menu. This site
+ * has no other keyword search, so show it beside the main nav on desktop too.
+ */
+@media (min-width: 769px) {
+  .aux-chrome #mega-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: none;
+    padding-inline: max(0px, calc((100% - 1400px) / 2));
+  }
+
+  .aux-chrome #mega-menu .main-nav__links {
+    flex: 1 1 auto;
+    margin: 0;
+  }
+
+  .aux-chrome #mega-menu .search {
+    display: block;
+    flex: 0 1 24rem;
+    padding: 0.4rem 1rem;
+  }
+
+  .aux-chrome #mega-menu .search .search__form :is(.search__input, button[type="submit"]) {
+    height: 2.5rem;
+    padding-block: 0;
+  }
+}
